@@ -4,14 +4,14 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <p className="text-sm text-gray-600">
-            Created by{' '}
+            Powered by{' '}
             <a 
-              href="https://merktop.com/" 
+              href="https://merktopai.com" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-blue-600 hover:text-blue-800 font-medium transition-colors duration-200"
             >
-              Merktop
+              Merktop AI
             </a>
           </p>
         </div>
